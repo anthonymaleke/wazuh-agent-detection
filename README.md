@@ -2,7 +2,7 @@
 
 Part 3 of 3 in the Wazuh SIEM Lab on Azure. This repository adds a Windows Server VM, installs and enrolls the Wazuh agent, then generates two real detections: failed logons and file integrity monitoring changes.
 
-Video walkthrough: [Full lab on YouTube](YOUTUBE_VIDEO_LINK_HERE)
+Video walkthrough: [Full lab on YouTube](https://youtu.be/Sv7vw-rw3vo)
 
 Previous part: `wazuh-install`
 
