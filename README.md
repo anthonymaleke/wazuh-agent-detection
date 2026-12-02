@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://i.imgur.com/m0AfMLb.png" alt="Wazuh logo"/>
+</p>
+
 # wazuh-agent-detection
 
 Part 3 of 3 in the Wazuh SIEM Lab on Azure. This repository adds a Windows Server VM, installs and enrolls the Wazuh agent, then generates two real detections: failed logons and file integrity monitoring changes.
